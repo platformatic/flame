@@ -39,7 +39,7 @@
   "dependencies": {
     "@datadog/pprof": "5.21.0",
     "fastify": "^5.5.0",
-    "pprof-format": "^2.2.1",
+    "pprof-format": "^3.0.0",
     "pprof-to-md": "^0.2.0",
     "react-pprof": "^1.4.0"
   },
