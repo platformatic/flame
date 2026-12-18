@@ -54,7 +54,7 @@
     "cors": "^2.8.5",
     "eslint": "^9.0.0",
     "express": "^5.0.0",
-    "helmet": "^8.0.0",
+    "helmet": "^9.0.0",
     "light-my-request": "^6.6.0",
     "morgan": "^1.10.0",
     "neostandard": "^0.14.0"
